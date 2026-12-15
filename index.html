@@ -136,12 +136,16 @@
 </div>
 <div class="sticky" id="sticky"><a class="btn primary" href="https://revolut.me/aziomka" target="_blank" rel="noopener"><div>Помочь<small>Собрано <span id="raised2">0</span> € из 500 €</small></div><span class="arrow">→</span></a></div>
 <script>
-// === ПРОГРЕСС: меняйте только эти три строки ===
-const RAISED = 60;         // сколько собрано, €
+// === ПРОГРЕСС: подтягивается из публичной Google-таблицы (только итог, без имён) ===
+// Если таблица недоступна, показываются эти запасные значения.
+let RAISED = 215;          // сколько собрано, €
 const GOAL = 500;          // цель, €
-const UPDATED = "15 декабря";
+let UPDATED = "15 декабря";
+const SHEET = "https://docs.google.com/spreadsheets/d/1Rs-saArGgZSY6DI-oQgBz7UThsh0jBnTw03EDudhFSE/gviz/tq?tqx=out:csv&headers=1";
 // ===============================================
-document.getElementById("raised").textContent=RAISED;document.getElementById("goal").textContent=GOAL;document.getElementById("updated").textContent=UPDATED;document.getElementById("raised2").textContent=RAISED;document.getElementById("bar").style.width=Math.min(100,RAISED/GOAL*100)+"%";
+function show(){document.getElementById("raised").textContent=RAISED;document.getElementById("goal").textContent=GOAL;document.getElementById("updated").textContent=UPDATED;document.getElementById("raised2").textContent=RAISED;document.getElementById("bar").style.width=Math.min(100,RAISED/GOAL*100)+"%";}
+show();
+fetch(SHEET,{credentials:"omit",cache:"no-store"}).then(r=>r.text()).then(t=>{const v=t.trim().split("\n")[1].split(",").map(x=>x.replace(/"/g,"").trim());const n=Math.round(parseFloat(v[0].replace(/\s/g,"").replace(",",".")));if(n>=0){RAISED=n;if(v[2])UPDATED=v[2];show();}}).catch(()=>{});
 const st=document.getElementById("sticky");new IntersectionObserver(e=>st.classList.toggle("on",!e[0].isIntersecting&&e[0].boundingClientRect.top<0)).observe(document.getElementById("mainbtn"));
 function cp(b){const t=b.dataset.copy||b.previousElementSibling.textContent.replace(/^[^:]+:\s*/,'');const r=b.parentElement.nextElementSibling;if(r&&r.classList.contains('reveal'))r.classList.add('show');navigator.clipboard.writeText(t).then(()=>{b.textContent='Скопировано';setTimeout(()=>b.textContent='Копировать',1500)});}
 </script>

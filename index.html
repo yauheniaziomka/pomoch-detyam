@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сбор на лечебное питание для детей · «Дети в Беде»</title>
+<meta property="og:title" content="Сбор на лечебное питание для детей">
+<meta property="og:description" content="До 28 декабря собираем на энтеральное питание для подопечных фонда «Дети в Беде».">
+<style>
+  :root { --bg:#fff8f2; --card:#ffffff; --text:#2b2320; --muted:#7a6d66; --accent:#e4572e; --line:#f0e3d8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:480px; margin:0 auto; padding:24px 16px 48px; }
+  .cover { display:block; width:100%; height:auto; border-radius:16px; }
+  h1 { font-size:24px; margin:20px 0 8px; }
+  .lead { color:var(--muted); line-height:1.5; margin:0 0 16px; }
+  .progress { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:20px; }
+  .bar { height:10px; background:var(--line); border-radius:6px; overflow:hidden; margin:8px 0; }
+  .bar span { display:block; height:100%; width:0; background:var(--accent); }
+  .small { font-size:13px; color:var(--muted); }
+  .amounts { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 20px; }
+  .amounts div { flex:1 1 30%; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px; font-size:13px; text-align:center; }
+  .amounts b { display:block; font-size:16px; }
+  h2 { font-size:16px; margin:24px 0 10px; }
+  .btn { display:flex; justify-content:space-between; align-items:center; text-decoration:none; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-bottom:10px; font-weight:600; }
+  .btn small { display:block; font-weight:400; color:var(--muted); margin-top:2px; }
+  .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .btn.primary small { color:#ffe3d9; }
+  .btn > div { min-width:0; }
+  .btn .arrow { flex:none; margin-left:12px; font-size:20px; }
+  .btn.big { padding:18px 18px; font-size:24px; box-shadow:0 6px 18px rgba(228,87,46,.25); }
+  .btn.big small { font-size:12px; margin-top:4px; }
+  .copy { font-family:ui-monospace,Menlo,monospace; font-size:14px; background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:12px; margin-bottom:10px; display:flex; justify-content:space-between; gap:8px; align-items:center; word-break:break-all; }
+  .copy button { flex:none; border:0; background:var(--line); border-radius:8px; padding:6px 10px; cursor:pointer; }
+  .note { margin:0 0 12px; font-size:13px; color:var(--muted); line-height:1.5; }
+  .reveal { display:none; }
+  .reveal.show { display:block; animation:fade .25s ease; }
+  @keyframes fade { from { opacity:0; transform:translateY(-4px);} to { opacity:1; transform:none; } }
+  footer { margin-top:32px; font-size:12px; color:var(--muted); text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <svg class="cover" viewBox="0 0 640 360" role="img" aria-label="Иллюстрация: банка лечебной смеси с сердцем">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb38a"/><stop offset="1" stop-color="#e4572e"/></linearGradient>
+      <linearGradient id="can" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#fff4ec"/><stop offset="1" stop-color="#f3d9c6"/></linearGradient>
+    </defs>
+    <rect width="640" height="360" fill="url(#g)"/>
+    <circle cx="520" cy="70" r="120" fill="#fff" opacity=".12"/>
+    <circle cx="90" cy="330" r="140" fill="#fff" opacity=".10"/>
+    <circle cx="320" cy="200" r="130" fill="#fff" opacity=".18"/>
+    <ellipse cx="320" cy="312" rx="92" ry="12" fill="#9c3418" opacity=".25"/>
+    <rect x="240" y="120" width="160" height="190" rx="22" fill="url(#can)"/>
+    <rect x="232" y="100" width="176" height="38" rx="14" fill="#fff"/>
+    <rect x="232" y="124" width="176" height="10" fill="#f3d9c6"/>
+    <rect x="240" y="170" width="160" height="96" fill="#fde3d3"/>
+    <path d="M320 248c-26-17-44-31-44-50 0-13 10-22 22-22 9 0 17 5 22 13 5-8 13-13 22-13 12 0 22 9 22 22 0 19-18 33-44 50z" fill="#e4572e"/>
+    <g transform="rotate(-24 455 250)">
+      <rect x="420" y="246" width="96" height="12" rx="6" fill="#fff"/>
+      <ellipse cx="420" cy="252" rx="28" ry="20" fill="#fff"/>
+      <ellipse cx="420" cy="249" rx="20" ry="12" fill="#fde3d3"/>
+    </g>
+    <g fill="#fff">
+      <path transform="translate(150 110) scale(.7)" d="M0 24C-18 12-30 2-30-11c0-9 7-15 15-15 6 0 12 4 15 9 3-5 9-9 15-9 8 0 15 6 15 15 0 13-12 23-30 35z"/>
+      <path transform="translate(500 175) scale(.5)" d="M0 24C-18 12-30 2-30-11c0-9 7-15 15-15 6 0 12 4 15 9 3-5 9-9 15-9 8 0 15 6 15 15 0 13-12 23-30 35z" opacity=".85"/>
+      <path transform="translate(185 235) scale(.4)" d="M0 24C-18 12-30 2-30-11c0-9 7-15 15-15 6 0 12 4 15 9 3-5 9-9 15-9 8 0 15 6 15 15 0 13-12 23-30 35z" opacity=".7"/>
+    </g>
+    <g fill="#fff" opacity=".9">
+      <circle cx="110" cy="60" r="3"/><circle cx="560" cy="290" r="3"/><circle cx="430" cy="60" r="2.5"/><circle cx="60" cy="200" r="2"/><circle cx="600" cy="140" r="2"/>
+    </g>
+  </svg>
+
+  <h1>Еда, которая лечит</h1>
+  <p class="lead">До 28 декабря собираем 500 € на энтеральное питание для детей, подопечных фонда «Дети в Беде». Для многих из них это единственная еда, которую они могут получать.</p>
+
+  <div class="progress" style="margin-bottom:12px">
+    <b>Что такое энтеральное питание</b>
+    <p class="note" style="margin:6px 0 0">Это специальные лечебные смеси с полным набором белков, жиров, витаминов и калорий. Их получают дети, которые не могут нормально есть обычную еду: из-за нарушений глотания, тяжёлых неврологических диагнозов, болезней или после операций. Смесь пьют маленькими порциями или вводят через зонд. Без неё ребёнок теряет вес и слабеет, а со смесью растёт и лучше переносит лечение.</p>
+    <p class="note" style="margin:6px 0 0">Один день такого питания для ребёнка стоит около 10 €. Фонд закупает смеси для детей, чьим семьям их не хватает.</p>
+  </div>
+
+  <div class="progress">
+    <b>Собрано <span id="raised">0</span> € из <span id="goal">500</span> €</b>
+    <div class="bar"><span id="bar"></span></div>
+    <div class="small">Обновлено <span id="updated"></span>. Сбор идёт до 28 декабря.</div>
+  </div>
+
+  <div class="amounts">
+    <div><b>10 €</b>≈ день питания для ребёнка</div>
+    <div><b>30 €</b>≈ 3 дня</div>
+    <div><b>70 €</b>≈ неделя</div>
+  </div>
+
+  <h2>Самый быстрый способ, из любой страны</h2>
+  <a class="btn primary big" href="https://revolut.me/aziomka" target="_blank" rel="noopener">
+    <div>Помочь<small>Revolut, Google Pay, Apple Pay, картой любого банка</small></div>
+    <span class="arrow">→</span>
+  </a>
+
+  <h2>Из Европы</h2>
+  <div class="copy"><span>IBAN: ES88 0049 0008 7222 1716 0144</span><button data-copy="ES8800490008722217160144" onclick="cp(this)">Копировать</button></div>
+  <div class="copy"><span>Получатель: Yauheni Aziomka</span><button onclick="cp(this)">Копировать</button></div>
+  <p class="note">Обычный банковский перевод (SEPA) из любой страны Европы.</p>
+  <div class="copy"><span>Bizum: +34 624 062 211</span><button data-copy="624062211" onclick="cp(this)">Копировать</button></div>
+  <p class="note">Bizum работает только для испанских банков.</p>
+
+  <h2>Из Беларуси (BYN)</h2>
+  <div class="copy"><span>Альфа-Банк: 9112 3810 1736 9901</span><button data-copy="9112381017369901" data-reveal="by-name" onclick="cp(this)">Копировать</button></div>
+  <div class="copy"><span>Приорбанк: 5326 5800 0617 1646</span><button data-copy="5326580006171646" data-reveal="by-name" onclick="cp(this)">Копировать</button></div>
+  <div class="reveal" id="by-name">
+    <p class="note">Номер скопирован. Получатель, если банк спросит:</p>
+    <div class="copy"><span>Получатель: Liliya Aziomka</span><button onclick="cp(this)">Копировать</button></div>
+  </div>
+  <p class="note">Перевод с карты на карту в приложении вашего банка.</p>
+
+  <h2>Куда пойдут деньги</h2>
+  <p class="note">Мы хотим помочь фонду «Дети в Беде». Все собранные деньги я передам фонду на лечебное питание для детей, а после сбора покажу отчёт.</p>
+
+  <footer>Спасибо, что помогаете ❤️</footer>
+</div>
+<script>
+// === ПРОГРЕСС: меняйте только эти три строки ===
+const RAISED = 0;          // сколько собрано, €
+const GOAL = 500;          // цель, €
+const UPDATED = "15 декабря";
+// ===============================================
+document.getElementById("raised").textContent=RAISED;document.getElementById("goal").textContent=GOAL;document.getElementById("updated").textContent=UPDATED;document.getElementById("bar").style.width=Math.min(100,RAISED/GOAL*100)+"%";
+function cp(b){const t=b.dataset.copy||b.previousElementSibling.textContent.replace(/^[^:]+:\s*/,'');if(b.dataset.reveal)document.getElementById(b.dataset.reveal).classList.add('show');navigator.clipboard.writeText(t).then(()=>{b.textContent='Скопировано';setTimeout(()=>b.textContent='Копировать',1500)});}
+</script>
+</body>
+</html>
